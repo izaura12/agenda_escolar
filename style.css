@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Serif+Display&family=Lobster&display=swap');
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+
+}
+
+
+body {
+   
+    font-family: "Libertinus Serif Display", sans-serif;
+    background-image: linear-gradient(135deg, #f4f4f4, #f6edfc);
+    min-height: 100vh;
+    padding: 1rem;
+    color: #333;
+    line-height: 1.6;
+}
+
+.cotainer {
+      background-color: #ffffff;
+      max-width: 1200px;
+      margin: 0 auto;
+      border-radius: 16px;
+      box-shadow: 0px 20px 20px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+}  
+
+header {
+
+    background-image: linear-gradient(135deg, #c40c4c, #56052b);
+    color: #ffffff;
+    text-align: center;
+    padding: 2rem;
+
+}
+
+header h1 {
+   font-weight: bold;
+   font-size: 2.5rem;
+   margin-bottom: 0.5rem;
+   text-shadow: 0px 5px 5px rgba(0, 0, 0, 1);
+
+}
+
+header  {
+      font-size: 1.1rem;
+      font-weight: 350;
+      opacity: 0.8;
+}
+
+main {
+    padding: 2rem;
+    overflow-x: auto;
+
+}
+
+.agenda{
+     width: 100%;
+     background-color: #f7f7f7;
+     border-radius: 12px;
+     overflow: hidden;
+     box-shadow:0 4px 6px rgba(0, 0, 0, 0.1)  ;
+     border-collapse: collapse;
+     
+}
+
+.agenda th {
+     background-color:#9e1545;
+     color: #ffffff;
+     padding: 1rem;
+     font-weight: 600;
+     text-transform: uppercase;
+     font-size: 0.90rem;
+    letter-spacing: 0.5px;
+}
+
+.agenda th:first-child{
+ background-color: #660929;
+ font-weight: 500;
+}
+
+.agenda td {
+
+background-color: #f7f7f7;
+color: #333333;
+padding: 1rem; 
+text-align: center;
+border-bottom: 1px solid #e4e4e4;
+position: relative;
+}
+
+.agenda td :first-child {
+background-color: #efefef;
+border-right: 1px solid #e4e4e4;
+color: #666666;
+font-weight: 500;
+}
+
+.materia  {
+   
+    background-color:#68cb9b !important;
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    color: #ffffff;
+    font-size: 0.75rem;
+    border-radius:6px ;
+    margin-top: 0.25rem;
+    
+
+   /* 
+   display: block;
+   margin-bottom: 0.25rem;
+    font-weight: 600;
+    color: #555555;*/
+    
+}
+
+.professor {
+
+    display:block;
+    font-size: 0.8rem;
+    font-weight: 300;
+
+}
+
+.intervalo {
+   background-color: #fff6cc !important;
+   color: #c93403 !important;
+   font-weight: 700;
+   font-style: italic;
+   font-size: 1.1rem;
+
+}
+
+.legendas{
+    display: flex;
+    margin-top: 2rem;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.item-legenda {
+     display: flex;
+     color: #555555;
+     font-size: 1.2rem;
+     align-items: center;
+     gap: 0.2rem;
+
+}
+
+.item-legenda .cor-legenda {
+      width: 16px;
+      height:16px;
+      border-radius: 4px;
+      background-color: #c40c4c;
+
+}
+
